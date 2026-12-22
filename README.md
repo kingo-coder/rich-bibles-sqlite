@@ -37,6 +37,17 @@ were removed to keep the 66-book canon: Esther 10:4–13 and 11–16, Daniel
 The verse-number gap in Daniel 3 is deliberate. Other translations also
 legitimately omit disputed verses; verse gaps are not treated as errors.
 
+## Metadata manifest
+
+`sqlite/metadata.json` lists every database for discovery and verification:
+
+- `id`, `name` — translation id and display title
+- `path` — path relative to the repository root (`sqlite/<id>.sqlite`)
+- `created_at`, `updated_at` — publication and revision dates
+- `size_bytes` — file size
+- `sha256` — whole-file SHA-256 for download integrity
+- `content_sha256` — verse-content hash from the database `meta` table
+
 ## Database schema
 
 Every file is SQLite with three tables:

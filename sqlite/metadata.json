@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "path_base": "repository root",
+  "databases": [
+    {
+      "id": "asv",
+      "name": "American Standard Version (ASV)",
+      "path": "sqlite/asv.sqlite",
+      "created_at": "2026-12-15",
+      "updated_at": "2026-12-17",
+      "size_bytes": 23302144,
+      "sha256": "185ac4fb7c1e55b457c4c124fa3d2d5095dd5b945c60243ef8f86934a6b889e7",
+      "content_sha256": "3e008ac35aa1003b9a411f614ecceab97b96c3bae96ffcf9fa5d285981450360"
+    },
+    {
+      "id": "bab",
+      "name": "Berean Annotated Bible (BAB)",
+      "path": "sqlite/bab.sqlite",
+      "created_at": "2026-12-15",
+      "updated_at": "2026-12-17",
+      "size_bytes": 7114752,
+      "sha256": "0d2824c6e979537be4b07f35ba12ca14806e49f0f90873b07294fe5024174ec2",
+      "content_sha256": "65badd980dca37d6a5478561835077bee6e8478ab3c0a971572ae371c4ab5427"
+    },
+    {
+      "id": "bsb",
+      "name": "Berean Standard Bible (BSB)",
+      "path": "sqlite/bsb.sqlite",
+      "created_at": "2026-12-15",
+      "updated_at": "2026-12-17",
+      "size_bytes": 6336512,
+      "sha256": "9d12b07a94b8c17dde9aeb23965d9fdcbd75dcec7d3ad40acd33f34ba837d314",
+      "content_sha256": "45b9cbc17b0b181155efb2ad1f42b5ddbce416bae0d5b6d6dc5c86bf250feeb5"
+    },
+    {
+      "id": "dby",
+      "name": "Darby Translation (DBY)",
+      "path": "sqlite/dby.sqlite",
+      "created_at": "2026-12-15",
+      "updated_at": "2026-12-17",
+      "size_bytes": 22650880,
+      "sha256": "60fead99ba95441ee351906f1d1fe08e1a8ed458767e378de5553ac53ed2db3d",
+      "content_sha256": "25f44e70e78520297d31a5a926712b13bfba4b49c704772d3cde06a292acf317"
+    },
+    {
+      "id": "dra",
+      "name": "Douay-Rheims 1899 American Edition (DRA)",
+      "path": "sqlite/dra.sqlite",
+      "created_at": "2026-12-15",
+      "updated_at": "2026-12-17",
+      "size_bytes": 21893120,
+      "sha256": "d13c913c7fc3c490ef760e1e934fd0656bcff84b192ba8a5c110724023ba8043",
+      "content_sha256": "fa4aff63c9f005d160aa07730ba7d0202a7debf6191cac08dbb2dac1980e071c"
+    },
+    {
+      "id": "gnv",
+      "name": "Geneva Bible (GNV)",
+      "path": "sqlite/gnv.sqlite",
+      "created_at": "2026-12-15",
+      "updated_at": "2026-12-17",
+      "size_bytes": 5431296,
+      "sha256": "a04cc359b2f60347bef9bb67c68cdd89dd407a46cdaf1c63cff670da038ffb98",
+      "content_sha256": "f6b502582769fa1e5bffc5d6f65623f294116992e1b8b71750c542d2a17011df"
+    },
+    {
+      "id": "kjv",
+      "name": "King James Version (KJV)",
+      "path": "sqlite/kjv.sqlite",
+      "created_at": "2026-12-15",
+      "updated_at": "2026-12-17",
+      "size_bytes": 14622720,
+      "sha256": "f028176418b5bc86aa72672920edcac8b4535cb06ecf959340747ead4eb7348c",
+      "content_sha256": "6f4cbe5f1b2a62556cd43c8d0d77cd3f2c2c16d0193f08c2478956ec42c8c0b8"
+    },
+    {
+      "id": "rv",
+      "name": "Revised Version (RV)",
+      "path": "sqlite/rv.sqlite",
+      "created_at": "2026-12-15",
+      "updated_at": "2026-12-17",
+      "size_bytes": 23416832,
+      "sha256": "aa449e56670c792bed8894d300db257abed1047d6b21819d460be44c72b4048c",
+      "content_sha256": "869edc85db91b20e26b519ce4780013cbd29aa88fe189f8f731dddc222dafc3f"
+    },
+    {
+      "id": "web",
+      "name": "World English Bible (WEB)",
+      "path": "sqlite/web.sqlite",
+      "created_at": "2026-12-15",
+      "updated_at": "2026-12-17",
+      "size_bytes": 22892544,
+      "sha256": "fb6c5d507d95366662713cd76b384ea0a399ec2f4af7afcf17d5e8e007f59bec",
+      "content_sha256": "89426ab492e00d5de32ac7692d6af4d11ac4a8d6b6760bf62d31453a65f86247"
+    },
+    {
+      "id": "ylt",
+      "name": "Young's Literal Translation (YLT)",
+      "path": "sqlite/ylt.sqlite",
+      "created_at": "2026-12-15",
+      "updated_at": "2026-12-17",
+      "size_bytes": 5419008,
+      "sha256": "8d67f93fb880eaea397c7488614feb401dfdf01b119027f6431c79623269c739",
+      "content_sha256": "112130323f74c0c5e765a1107050507c7830fdc848c01e7b21381d0640c3f37a"
+    }
+  ]
+}
