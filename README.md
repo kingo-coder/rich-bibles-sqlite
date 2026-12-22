@@ -42,7 +42,7 @@ legitimately omit disputed verses; verse gaps are not treated as errors.
 `sqlite/metadata.json` lists every database for discovery and verification:
 
 - `id`, `name` — translation id and display title
-- `path` — path relative to the repository root (`sqlite/<id>.sqlite`)
+- `path` — file name relative to this `sqlite/` folder (`<id>.sqlite`)
 - `created_at`, `updated_at` — publication and revision dates
 - `size_bytes` — file size
 - `sha256` — whole-file SHA-256 for download integrity

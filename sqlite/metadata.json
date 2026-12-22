@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "path_base": "repository root",
+  "path_base": "sqlite",
   "databases": [
     {
       "id": "asv",
       "name": "American Standard Version (ASV)",
-      "path": "sqlite/asv.sqlite",
+      "path": "asv.sqlite",
       "created_at": "2026-12-15",
       "updated_at": "2026-12-17",
       "size_bytes": 23302144,
@@ -15,7 +15,7 @@
     {
       "id": "bab",
       "name": "Berean Annotated Bible (BAB)",
-      "path": "sqlite/bab.sqlite",
+      "path": "bab.sqlite",
       "created_at": "2026-12-15",
       "updated_at": "2026-12-17",
       "size_bytes": 7114752,
@@ -25,7 +25,7 @@
     {
       "id": "bsb",
       "name": "Berean Standard Bible (BSB)",
-      "path": "sqlite/bsb.sqlite",
+      "path": "bsb.sqlite",
       "created_at": "2026-12-15",
       "updated_at": "2026-12-17",
       "size_bytes": 6336512,
@@ -35,7 +35,7 @@
     {
       "id": "dby",
       "name": "Darby Translation (DBY)",
-      "path": "sqlite/dby.sqlite",
+      "path": "dby.sqlite",
       "created_at": "2026-12-15",
       "updated_at": "2026-12-17",
       "size_bytes": 22650880,
@@ -45,7 +45,7 @@
     {
       "id": "dra",
       "name": "Douay-Rheims 1899 American Edition (DRA)",
-      "path": "sqlite/dra.sqlite",
+      "path": "dra.sqlite",
       "created_at": "2026-12-15",
       "updated_at": "2026-12-17",
       "size_bytes": 21893120,
@@ -55,7 +55,7 @@
     {
       "id": "gnv",
       "name": "Geneva Bible (GNV)",
-      "path": "sqlite/gnv.sqlite",
+      "path": "gnv.sqlite",
       "created_at": "2026-12-15",
       "updated_at": "2026-12-17",
       "size_bytes": 5431296,
@@ -65,7 +65,7 @@
     {
       "id": "kjv",
       "name": "King James Version (KJV)",
-      "path": "sqlite/kjv.sqlite",
+      "path": "kjv.sqlite",
       "created_at": "2026-12-15",
       "updated_at": "2026-12-17",
       "size_bytes": 14622720,
@@ -75,7 +75,7 @@
     {
       "id": "rv",
       "name": "Revised Version (RV)",
-      "path": "sqlite/rv.sqlite",
+      "path": "rv.sqlite",
       "created_at": "2026-12-15",
       "updated_at": "2026-12-17",
       "size_bytes": 23416832,
@@ -85,7 +85,7 @@
     {
       "id": "web",
       "name": "World English Bible (WEB)",
-      "path": "sqlite/web.sqlite",
+      "path": "web.sqlite",
       "created_at": "2026-12-15",
       "updated_at": "2026-12-17",
       "size_bytes": 22892544,
@@ -95,7 +95,7 @@
     {
       "id": "ylt",
       "name": "Young's Literal Translation (YLT)",
-      "path": "sqlite/ylt.sqlite",
+      "path": "ylt.sqlite",
       "created_at": "2026-12-15",
       "updated_at": "2026-12-17",
       "size_bytes": 5419008,
