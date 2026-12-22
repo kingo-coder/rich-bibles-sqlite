@@ -43,7 +43,7 @@ legitimately omit disputed verses; verse gaps are not treated as errors.
 
 - `id`, `name` — translation id and display title
 - `path` — file name relative to this `sqlite/` folder (`<id>.sqlite`)
-- `created_at`, `updated_at` — publication and revision dates
+- `created_at`, `updated_at` — publication and revision timestamps (ISO 8601 UTC)
 - `size_bytes` — file size
 - `sha256` — whole-file SHA-256 for download integrity
 - `content_sha256` — verse-content hash from the database `meta` table
